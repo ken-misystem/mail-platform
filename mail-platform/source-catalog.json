@@ -40939,7 +40939,7 @@
     "provider": "package"
   },
   "usr/local/lib/mail-management-operations-v1/publish_runtime.py": {
-    "baseline_sha256": "631793456c0b0315c9013293aa31525b27d284628a36919907ff0c40dcea3042",
+    "baseline_sha256": "5290f781933bda1dd5d07058167ac1c664957688908c38b160ca173266b982b0",
     "path": "payload/usr/local/lib/mail-management-operations-v1/publish_runtime.py",
     "provider": "package"
   },
